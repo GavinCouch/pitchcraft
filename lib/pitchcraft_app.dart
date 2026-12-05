@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
+import 'practice_screen.dart';
 import 'screen_layout.dart';
 import 'tuner_screen.dart';
 
@@ -43,14 +44,7 @@ class _AppShellState extends State<_AppShell> {
           index: _destination,
           children: const [
             TunerScreen(),
-            ScreenLayout(
-              children: [
-                ScreenIntro(
-                  title: 'Practice',
-                  description: 'Work through a short melody.',
-                ),
-              ],
-            ),
+            PracticeScreen(),
             ScreenLayout(
               children: [
                 ScreenIntro(
