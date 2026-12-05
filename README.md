@@ -6,7 +6,7 @@ I'm creating Pitchcraft to help people get more out of playing an instrument. Th
 
 Pitchcraft starts with a tuner, but my ambition is to go further. I want a musician to be able to play a melody, see where their pitch or timing drifted, and practice the passage that needs attention. As the product grows, I want practice to feel more like playing music and less like repeating drills.
 
-Pitchcraft is currently in the planning stage. The features and technology described here are our plans, not finished software.
+We're starting with an Android preview of the player experience. It shows sample tuner and practice feedback and lets you save a starting tempo. Live audio and exercise analysis are part of our first-version plan.
 
 ## Why Pitchcraft
 
@@ -31,6 +31,17 @@ We want feedback to be specific and trustworthy. The app should distinguish a wr
 2. Build one complete experience from tuning to playing and reviewing a short exercise.
 3. Add passage retry and Musical Detective using the same note detection and exercise data.
 4. Test with musicians, improve unreliable feedback, and prepare an Android beta.
+
+### Run the Android preview
+
+Set up Flutter and the Android SDK, then connect an Android device or start an emulator. Run these commands from the repository root.
+
+```sh
+flutter pub get
+flutter run
+```
+
+Run `flutter analyze` and `flutter test` to check the Dart code and player flows.
 
 ## Where I want to take Pitchcraft
 
