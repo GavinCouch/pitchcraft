@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
 import 'screen_layout.dart';
+import 'tuner_screen.dart';
 
 class PitchcraftApp extends StatelessWidget {
   const PitchcraftApp({super.key});
@@ -41,14 +42,7 @@ class _AppShellState extends State<_AppShell> {
         child: IndexedStack(
           index: _destination,
           children: const [
-            ScreenLayout(
-              children: [
-                ScreenIntro(
-                  title: 'Guitar tuner',
-                  description: 'Tune one string at a time.',
-                ),
-              ],
-            ),
+            TunerScreen(),
             ScreenLayout(
               children: [
                 ScreenIntro(
