@@ -92,7 +92,17 @@ class _AppShellState extends State<_AppShell> {
     return Scaffold(
       appBar: AppBar(
         title: const Row(
-          children: [PitchcraftMark(), SizedBox(width: 12), Text('Pitchcraft')],
+          children: [
+            PitchcraftMark(),
+            SizedBox(width: 12),
+            Flexible(
+              child: Text(
+                'Pitchcraft',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ],
         ),
       ),
       body: SafeArea(

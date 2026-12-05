@@ -53,10 +53,8 @@ class _SampleReview extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-
     return Scaffold(
-      appBar: AppBar(title: const Text('Practice')),
+      appBar: AppBar(title: const Text('Review')),
       body: const SafeArea(
         top: false,
         child: ScreenLayout(
@@ -90,35 +88,13 @@ class _SampleReview extends StatelessWidget {
               ),
             ),
             SizedBox(height: 24),
-            _RetrySuggestion(),
+            ScreenIntro(
+              title: 'What to try next',
+              description: 'Slow down and play the first two notes again. Keep the gap between them even.',
+            ),
           ],
         ),
       ),
-      bottomNavigationBar: SafeArea(
-        minimum: const EdgeInsets.fromLTRB(20, 8, 20, 12),
-        child: Center(
-          heightFactor: 1,
-          child: TextButton(
-            style: TextButton.styleFrom(
-              foregroundColor: theme.colorScheme.primary,
-            ),
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Back to practice'),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _RetrySuggestion extends StatelessWidget {
-  const _RetrySuggestion();
-
-  @override
-  Widget build(BuildContext context) {
-    return const ScreenIntro(
-      title: 'What to try next',
-      description: 'Slow down and play the first two notes again. Keep the gap between them even.',
     );
   }
 }

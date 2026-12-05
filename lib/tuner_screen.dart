@@ -114,9 +114,13 @@ class _PitchMeter extends StatelessWidget {
                   ],
                 ),
               ),
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: const [Text('Flat'), Text('In tune'), Text('Sharp')],
+              const SizedBox(
+                width: double.infinity,
+                child: Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  spacing: 4,
+                  children: [Text('Flat'), Text('In tune'), Text('Sharp')],
+                ),
               ),
             ],
           ),
