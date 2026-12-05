@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import 'pitchcraft_app.dart';
+import 'tempo_preferences.dart';
 
 void main() {
-  runApp(const PitchcraftApp());
+  runApp(PitchcraftApp(preferences: SqliteTempoPreferences()));
 }

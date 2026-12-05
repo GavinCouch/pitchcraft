@@ -2,11 +2,14 @@ import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
 import 'practice_screen.dart';
-import 'screen_layout.dart';
+import 'settings_screen.dart';
+import 'tempo_preferences.dart';
 import 'tuner_screen.dart';
 
 class PitchcraftApp extends StatelessWidget {
-  const PitchcraftApp({super.key});
+  const PitchcraftApp({super.key, required this.preferences});
+
+  final TempoPreferences preferences;
 
   @override
   Widget build(BuildContext context) {
@@ -15,13 +18,15 @@ class PitchcraftApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: pitchcraftTheme(Brightness.light),
       darkTheme: pitchcraftTheme(Brightness.dark),
-      home: const _AppShell(),
+      home: _AppShell(preferences: preferences),
     );
   }
 }
 
 class _AppShell extends StatefulWidget {
-  const _AppShell();
+  const _AppShell({required this.preferences});
+
+  final TempoPreferences preferences;
 
   @override
   State<_AppShell> createState() => _AppShellState();
@@ -29,6 +34,58 @@ class _AppShell extends StatefulWidget {
 
 class _AppShellState extends State<_AppShell> {
   int _destination = 0;
+  int _tempo = defaultPracticeTempo;
+  bool _loadingTempo = true;
+  bool _savingTempo = false;
+  bool _loadFailed = false;
+  bool _saveFailed = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadTempo();
+  }
+
+  Future<void> _loadTempo() async {
+    try {
+      final tempo = await widget.preferences.load();
+      if (!mounted) return;
+      setState(() {
+        _tempo = tempo;
+        _loadingTempo = false;
+        _loadFailed = false;
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _loadingTempo = false;
+        _loadFailed = true;
+      });
+    }
+  }
+
+  Future<void> _saveTempo(int tempo) async {
+    if (tempo == _tempo || _loadingTempo || _savingTempo || _loadFailed) return;
+    setState(() {
+      _savingTempo = true;
+      _saveFailed = false;
+    });
+
+    try {
+      await widget.preferences.save(tempo);
+      if (!mounted) return;
+      setState(() {
+        _tempo = tempo;
+        _savingTempo = false;
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _savingTempo = false;
+        _saveFailed = true;
+      });
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -42,16 +99,24 @@ class _AppShellState extends State<_AppShell> {
         top: false,
         child: IndexedStack(
           index: _destination,
-          children: const [
-            TunerScreen(),
-            PracticeScreen(),
-            ScreenLayout(
-              children: [
-                ScreenIntro(
-                  title: 'Settings',
-                  description: 'Set your practice preferences.',
-                ),
-              ],
+          children: [
+            const TunerScreen(),
+            PracticeScreen(tempo: _tempo),
+            SettingsScreen(
+              tempo: _tempo,
+              busy: _loadingTempo || _savingTempo,
+              error: _loadFailed
+                  ? 'Your saved tempo could not be loaded.'
+                  : _saveFailed
+                  ? 'Your tempo could not be saved. Try again.'
+                  : null,
+              onSelect: _loadFailed ? null : _saveTempo,
+              onRetry: _loadFailed
+                  ? () {
+                      setState(() => _loadingTempo = true);
+                      _loadTempo();
+                    }
+                  : null,
             ),
           ],
         ),

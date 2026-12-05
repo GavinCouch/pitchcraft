@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'screen_layout.dart';
 
 class PracticeScreen extends StatelessWidget {
-  const PracticeScreen({super.key, this.tempo = 80});
+  const PracticeScreen({super.key, required this.tempo});
 
   final int tempo;
 
