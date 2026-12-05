@@ -1,5 +1,7 @@
 # Pitchcraft
 
+<img src="assets/pitchcraft-logo.png" alt="Pitchcraft logo" width="480">
+
 Pitchcraft is an idea for a music practice app that listens as you play. It starts with an on-device tuner, then goes further: it helps you find where a performance drifts in pitch or timing and gives you a useful place to start practicing.
 
 This project is at the concept stage. The features below are ideas, not working software yet.
