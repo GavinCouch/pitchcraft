@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "open_string_walk",
+  "title": "Open String Warm-Up",
+  "subtitle": "Clean single-note picking across all six open strings",
+  "source": "Original (Pitchcraft)",
+  "difficulty": "beginner",
+  "instrument": "guitar_standard",
+  "keySignature": "E minor",
+  "defaultTempoBpm": 70,
+  "timeSignature": { "beatsPerBar": 4, "beatUnit": 4 },
+  "countInBeats": 4,
+  "detectivePhraseLength": 4,
+  "notes": [
+    {
+      "index": 0,
+      "note": "E2",
+      "midi": 40,
+      "startBeat": 0.0,
+      "durationBeats": 1.0,
+      "string": 6,
+      "fret": 0,
+      "hint": "Lowest open string (6th string)."
+    },
+    {
+      "index": 1,
+      "note": "A2",
+      "midi": 45,
+      "startBeat": 1.0,
+      "durationBeats": 1.0,
+      "string": 5,
+      "fret": 0,
+      "hint": "Up a fourth to the open 5th string."
+    },
+    {
+      "index": 2,
+      "note": "D3",
+      "midi": 50,
+      "startBeat": 2.0,
+      "durationBeats": 1.0,
+      "string": 4,
+      "fret": 0,
+      "hint": "Up another fourth to the open 4th string."
+    },
+    {
+      "index": 3,
+      "note": "G3",
+      "midi": 55,
+      "startBeat": 3.0,
+      "durationBeats": 1.0,
+      "string": 3,
+      "fret": 0,
+      "hint": "Open 3rd string (G)."
+    },
+    {
+      "index": 4,
+      "note": "B3",
+      "midi": 59,
+      "startBeat": 4.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 0,
+      "hint": "Up a major third to the open 2nd string."
+    },
+    {
+      "index": 5,
+      "note": "E4",
+      "midi": 64,
+      "startBeat": 5.0,
+      "durationBeats": 1.0,
+      "string": 1,
+      "fret": 0,
+      "hint": "Top open string (high E)."
+    },
+    {
+      "index": 6,
+      "note": "B3",
+      "midi": 59,
+      "startBeat": 6.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 0,
+      "hint": "Step back down to the open 2nd string."
+    },
+    {
+      "index": 7,
+      "note": "G3",
+      "midi": 55,
+      "startBeat": 7.0,
+      "durationBeats": 1.0,
+      "string": 3,
+      "fret": 0,
+      "hint": "Finish cleanly on the open 3rd string."
+    }
+  ]
+}

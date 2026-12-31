@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "greensleeves_motif",
+  "title": "Greensleeves Motif",
+  "subtitle": "Classic 3/4 folk melody testing interval leaps and phrasing",
+  "source": "Public Domain (Traditional English Folk)",
+  "difficulty": "intermediate",
+  "instrument": "guitar_standard",
+  "keySignature": "A minor",
+  "defaultTempoBpm": 80,
+  "timeSignature": { "beatsPerBar": 3, "beatUnit": 4 },
+  "countInBeats": 3,
+  "detectivePhraseLength": 4,
+  "notes": [
+    {
+      "index": 0,
+      "note": "A3",
+      "midi": 57,
+      "startBeat": 0.0,
+      "durationBeats": 1.0,
+      "string": 3,
+      "fret": 2,
+      "hint": "Begins on the 2nd fret of the G string."
+    },
+    {
+      "index": 1,
+      "note": "C4",
+      "midi": 60,
+      "startBeat": 1.0,
+      "durationBeats": 2.0,
+      "string": 2,
+      "fret": 1,
+      "hint": "Leaps up a minor third to the 1st fret on the B string."
+    },
+    {
+      "index": 2,
+      "note": "D4",
+      "midi": 62,
+      "startBeat": 3.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 3,
+      "hint": "Whole step up to the 3rd fret on the B string."
+    },
+    {
+      "index": 3,
+      "note": "E4",
+      "midi": 64,
+      "startBeat": 4.0,
+      "durationBeats": 1.5,
+      "string": 1,
+      "fret": 0,
+      "hint": "Open high E string held for a dotted beat."
+    },
+    {
+      "index": 4,
+      "note": "F#4",
+      "midi": 66,
+      "startBeat": 5.5,
+      "durationBeats": 0.5,
+      "string": 1,
+      "fret": 2,
+      "hint": "Quick neighbor note on the 2nd fret of string 1."
+    },
+    {
+      "index": 5,
+      "note": "E4",
+      "midi": 64,
+      "startBeat": 6.0,
+      "durationBeats": 1.0,
+      "string": 1,
+      "fret": 0,
+      "hint": "Returns to the open high E string."
+    },
+    {
+      "index": 6,
+      "note": "D4",
+      "midi": 62,
+      "startBeat": 7.0,
+      "durationBeats": 2.0,
+      "string": 2,
+      "fret": 3,
+      "hint": "Drops back to the 3rd fret on the B string."
+    },
+    {
+      "index": 7,
+      "note": "B3",
+      "midi": 59,
+      "startBeat": 9.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 0,
+      "hint": "Ends on the open B string."
+    }
+  ]
+}

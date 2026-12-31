@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "c_major_position_climb",
+  "title": "C Major First-Position Climb",
+  "subtitle": "One-octave scale checking fretted intonation across four strings",
+  "source": "Original (Pitchcraft)",
+  "difficulty": "beginner",
+  "instrument": "guitar_standard",
+  "keySignature": "C major",
+  "defaultTempoBpm": 80,
+  "timeSignature": { "beatsPerBar": 4, "beatUnit": 4 },
+  "countInBeats": 4,
+  "detectivePhraseLength": 4,
+  "notes": [
+    {
+      "index": 0,
+      "note": "C3",
+      "midi": 48,
+      "startBeat": 0.0,
+      "durationBeats": 1.0,
+      "string": 5,
+      "fret": 3,
+      "hint": "Starts on the 3rd fret of the A string."
+    },
+    {
+      "index": 1,
+      "note": "D3",
+      "midi": 50,
+      "startBeat": 1.0,
+      "durationBeats": 1.0,
+      "string": 4,
+      "fret": 0,
+      "hint": "Open D string."
+    },
+    {
+      "index": 2,
+      "note": "E3",
+      "midi": 52,
+      "startBeat": 2.0,
+      "durationBeats": 1.0,
+      "string": 4,
+      "fret": 2,
+      "hint": "2nd fret on the D string."
+    },
+    {
+      "index": 3,
+      "note": "F3",
+      "midi": 53,
+      "startBeat": 3.0,
+      "durationBeats": 1.0,
+      "string": 4,
+      "fret": 3,
+      "hint": "Half-step up to the 3rd fret on the D string."
+    },
+    {
+      "index": 4,
+      "note": "G3",
+      "midi": 55,
+      "startBeat": 4.0,
+      "durationBeats": 1.0,
+      "string": 3,
+      "fret": 0,
+      "hint": "Open G string."
+    },
+    {
+      "index": 5,
+      "note": "A3",
+      "midi": 57,
+      "startBeat": 5.0,
+      "durationBeats": 1.0,
+      "string": 3,
+      "fret": 2,
+      "hint": "2nd fret on the G string."
+    },
+    {
+      "index": 6,
+      "note": "B3",
+      "midi": 59,
+      "startBeat": 6.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 0,
+      "hint": "Open B string."
+    },
+    {
+      "index": 7,
+      "note": "C4",
+      "midi": 60,
+      "startBeat": 7.0,
+      "durationBeats": 1.0,
+      "string": 2,
+      "fret": 1,
+      "hint": "Half-step up to the 1st fret on the B string."
+    }
+  ]
+}
