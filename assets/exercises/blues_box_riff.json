@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "blues_box_riff",
+  "title": "A Minor Blues Box Riff",
+  "subtitle": "Syncopated fifth-position blues phrase with chromatic passing tone",
+  "source": "Original (Pitchcraft)",
+  "difficulty": "intermediate",
+  "instrument": "guitar_standard",
+  "keySignature": "A minor",
+  "defaultTempoBpm": 90,
+  "timeSignature": { "beatsPerBar": 4, "beatUnit": 4 },
+  "countInBeats": 4,
+  "detectivePhraseLength": 5,
+  "notes": [
+    {
+      "index": 0,
+      "note": "A2",
+      "midi": 45,
+      "startBeat": 0.0,
+      "durationBeats": 1.0,
+      "string": 6,
+      "fret": 5,
+      "hint": "Root note on the 5th fret of the low E string."
+    },
+    {
+      "index": 1,
+      "note": "C3",
+      "midi": 48,
+      "startBeat": 1.0,
+      "durationBeats": 0.5,
+      "string": 6,
+      "fret": 8,
+      "hint": "Minor third jump up to the 8th fret on string 6."
+    },
+    {
+      "index": 2,
+      "note": "D3",
+      "midi": 50,
+      "startBeat": 1.5,
+      "durationBeats": 1.0,
+      "string": 5,
+      "fret": 5,
+      "hint": "Off-beat arrival on the 5th fret of the A string."
+    },
+    {
+      "index": 3,
+      "note": "D#3",
+      "midi": 51,
+      "startBeat": 2.5,
+      "durationBeats": 0.5,
+      "string": 5,
+      "fret": 6,
+      "hint": "Quick blue note passing tone on the 6th fret of string 5."
+    },
+    {
+      "index": 4,
+      "note": "E3",
+      "midi": 52,
+      "startBeat": 3.0,
+      "durationBeats": 1.0,
+      "string": 5,
+      "fret": 7,
+      "hint": "Lands on the fifth (7th fret, A string)."
+    },
+    {
+      "index": 5,
+      "note": "G3",
+      "midi": 55,
+      "startBeat": 4.0,
+      "durationBeats": 1.0,
+      "string": 4,
+      "fret": 5,
+      "hint": "Crosses to the 5th fret of the D string."
+    },
+    {
+      "index": 6,
+      "note": "A3",
+      "midi": 57,
+      "startBeat": 5.0,
+      "durationBeats": 1.5,
+      "string": 4,
+      "fret": 7,
+      "hint": "Octave A on the 7th fret of the D string."
+    },
+    {
+      "index": 7,
+      "note": "E3",
+      "midi": 52,
+      "startBeat": 6.5,
+      "durationBeats": 1.5,
+      "string": 5,
+      "fret": 7,
+      "hint": "Resolves back down to the 7th fret of the A string."
+    }
+  ]
+}

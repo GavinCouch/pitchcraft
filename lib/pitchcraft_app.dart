@@ -1,15 +1,24 @@
 import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
+import 'exercises/exercise_repository.dart';
+import 'practice/practice_progress_store.dart';
 import 'practice_screen.dart';
 import 'settings_screen.dart';
 import 'tempo_preferences.dart';
 import 'tuner_screen.dart';
 
 class PitchcraftApp extends StatelessWidget {
-  const PitchcraftApp({super.key, required this.preferences});
+  const PitchcraftApp({
+    super.key,
+    required this.preferences,
+    this.exerciseRepository,
+    this.progressStore,
+  });
 
   final TempoPreferences preferences;
+  final ExerciseRepository? exerciseRepository;
+  final PracticeProgressStore? progressStore;
 
   @override
   Widget build(BuildContext context) {
@@ -18,27 +27,48 @@ class PitchcraftApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: pitchcraftTheme(Brightness.light),
       darkTheme: pitchcraftTheme(Brightness.dark),
-      home: _AppShell(preferences: preferences),
+      home: _AppShell(
+        preferences: preferences,
+        exerciseRepository: exerciseRepository,
+        progressStore: progressStore,
+      ),
     );
   }
 }
 
 class _AppShell extends StatefulWidget {
-  const _AppShell({required this.preferences});
+  const _AppShell({
+    required this.preferences,
+    this.exerciseRepository,
+    this.progressStore,
+  });
 
   final TempoPreferences preferences;
+  final ExerciseRepository? exerciseRepository;
+  final PracticeProgressStore? progressStore;
 
   @override
   State<_AppShell> createState() => _AppShellState();
 }
 
 class _AppShellState extends State<_AppShell> {
+  late final ExerciseRepository _fallbackExerciseRepository =
+      AssetExerciseRepository();
+  late final PracticeProgressStore _fallbackProgressStore =
+      InMemoryPracticeProgressStore();
+
   int _destination = 0;
   int _tempo = defaultPracticeTempo;
   bool _loadingTempo = true;
   bool _savingTempo = false;
   bool _loadFailed = false;
   bool _saveFailed = false;
+
+  ExerciseRepository get _exerciseRepository =>
+      widget.exerciseRepository ?? _fallbackExerciseRepository;
+
+  PracticeProgressStore get _progressStore =>
+      widget.progressStore ?? _fallbackProgressStore;
 
   @override
   void initState() {
@@ -111,7 +141,12 @@ class _AppShellState extends State<_AppShell> {
           index: _destination,
           children: [
             const TunerScreen(),
-            PracticeScreen(tempo: _tempo),
+            PracticeScreen(
+              tempo: _tempo,
+              exerciseRepository: _exerciseRepository,
+              progressStore: _progressStore,
+              isActive: _destination == 1,
+            ),
             SettingsScreen(
               tempo: _tempo,
               busy: _loadingTempo || _savingTempo,

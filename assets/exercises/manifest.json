@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "exercises": [
+    "assets/exercises/ode_to_joy_phrase.json",
+    "assets/exercises/open_string_walk.json",
+    "assets/exercises/c_major_position_climb.json",
+    "assets/exercises/blues_box_riff.json",
+    "assets/exercises/greensleeves_motif.json"
+  ]
+}
